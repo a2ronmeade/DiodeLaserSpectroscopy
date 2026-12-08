@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import numpy as np, pandas as pd
 from scipy.optimize import curve_fit
 
-PLOTS_DIR = Path(__file__).resolve().parent / "plots"
+PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots"
 
 plt.rcParams.update({
     "font.size": 16,

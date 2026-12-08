@@ -10,7 +10,7 @@ project/
     plot.py
     calibration.py
     saturation.py
-    plots/
+  plots/
   data/
     T0007.CSV  T0014.CSV  T0015.CSV  T0016.CSV  T0017.CSV
 ```
@@ -49,7 +49,7 @@ Channels: CH1 = piezo monitor, CH2 = detector, CH3 = reference beam (Doppler onl
 5. Saves `plots/saturated.png` (annotated spectra) and `plots/sinefits.png` (fringe fits and residuals).
 
 **`plot.py`** displays one oscilloscope trace file and saves it to `plots/<file>.png`.
-All generated plots are saved under `python/plots/`, with larger text and units on the axes.
+All generated plots are saved under the project-level `plots/` folder, with larger text and units on the axes.
 
 ## Things to know
 

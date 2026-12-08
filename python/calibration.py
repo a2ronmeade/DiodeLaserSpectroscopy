@@ -51,7 +51,7 @@ ax[0].plot(t, d.CH3, label="CH3 (Doppler, no pump)"); ax[0].plot(t, d.CH4, label
 ax[0].plot(te, np.interp(te, t, s), "k.")
 ax[0].plot(tc, np.interp(tc, t, y), "rx")
 ax[0].set(title="Doppler signal and fringes", xlabel="Time (ms)", ylabel="Voltage (V)")
-ax[0].legend()
+ax[0].legend(loc="lower left", fontsize=10)
 ax[1].plot(te, n, "o"); ax[1].plot(te, np.polyval(p, te))
 ax[1].set(title="Fringe calibration", xlabel="Time (ms)", ylabel="Fringe number (fringes)")
 ax[2].plot(te, n - np.polyval(p, te), "o")
