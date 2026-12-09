@@ -4,7 +4,7 @@ from scipy.signal import find_peaks
 from common import load, gauss_fit, save_plot
 
 c = 2.998e8
-DL, SIG_DL = 0.2545, 0.005   # m: measured interferometer arm-length difference and its uncertainty
+DL, SIG_DL = 0.24, 0.0075   # m: measured interferometer arm-length difference and its uncertainty
 known = {"87": 6834.68, "85": 3035.73}   # ground-state hyperfine splittings (MHz)
 
 d = load("T0007"); t = d.t.values
